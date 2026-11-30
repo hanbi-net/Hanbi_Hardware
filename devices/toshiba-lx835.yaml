@@ -1,0 +1,30 @@
+# Candidate entry. Not tested: tier stays blank until a run of the public test is on record.
+
+name: "Toshiba LX835 All-in-One"
+maker: "Toshiba"
+model: "LX835 (part no. PQQ14U-005003)"
+tier: ""            # certified | community | not-working (only Hanbi sets certified)
+hardware:
+  cpu: "Intel Core i3-2370M, 2 cores / 4 threads, 2.4 GHz, no turbo, no AES-NI"
+  ram: "6 GB DDR3 in this unit (5.8 GB usable on OPNsense)"
+  storage: "1 TB SATA hard drive (Seagate ST1000DM003); DVD writer"
+  ports: "1x 1GbE onboard, Qualcomm Atheros AR8161 (alc); a second port needs a USB adapter, here a Realtek RTL8153 (ure)"
+tested:
+  opnsense: ""
+  pazuzu: ""
+  date: ""
+  by: ""
+result: ""
+known_issues:
+  - "Built-in Wi-Fi (Realtek RTL8723AE, PCIe) gets no driver on OPNsense 26.7: it shows as none1"
+  - "Only one onboard Ethernet port. A USB adapter on a USB 2.0 port runs at 480 Mbps; use the USB 3.0 (XHCI) port"
+notes: |
+  A 23-inch 1920x1080 touchscreen all-in-one from 2012-2013, sold in several configurations; this entry is the i3-2370M one.
+  Seen on Hanbi's test unit with a fresh OPNsense 26.7 install: the AR8161 attaches as alc0 and the RTL8153 adapter as ue0.
+  Sources:
+  - https://www.intel.com/content/www/us/en/products/sku/53442/intel-core-i32370m-processor-3m-cache-2-40-ghz/specifications.html
+  - https://www.officedepot.com/a/products/770137/Toshiba-LX835-D3220-All-in-One/
+  - https://manpages.debian.org/testing/freebsd-manpages/alc.4freebsd.en.html
+  - https://dyn.manpages.debian.org/trixie/freebsd-manpages/ure.4freebsd
+photos: []          # no serial numbers, IP addresses, keys or QR codes in shot
+buy_links: []       # discontinued; Toshiba no longer sells it
