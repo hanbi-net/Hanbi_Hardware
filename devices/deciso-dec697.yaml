@@ -1,0 +1,30 @@
+# Candidate entry from research. Not tested: tier stays blank until a run of the public test is on record.
+
+name: "DEC697 OPNsense desktop security appliance"
+maker: "Deciso"
+model: "DEC697"
+tier: ""            # certified | community | not-working (only Hanbi sets certified)
+hardware:
+  cpu: "AMD G-Series SoC, 4 cores, up to 1.8 GHz (exact model not published)"
+  ram: "8 GB DDR3"
+  storage: "256 GB NVMe SSD"
+  ports: "4x 2.5GbE RJ45 (Deciso does not name the network controller)"
+tested:
+  opnsense: ""
+  pazuzu: ""
+  date: ""
+  by: ""
+result: ""
+known_issues: []
+notes: |
+  Made by Deciso, the company behind OPNsense, and sold with OPNsense installed and a year of its Business Edition.
+  One USB port and one console port. 22 x 185 x 134 mm, about 13 W in use.
+  Sources:
+  - https://shop.opnsense.com/product/dec697-opnsense-desktop-security-appliance/
+  - https://mikrotikbg.shop/en/products/DEC697
+photos: []          # no serial numbers, IP addresses, keys or QR codes in shot
+buy_links:          # optional; never affects the tier
+  - store: "Deciso"
+    url: "https://shop.opnsense.com/product/dec697-opnsense-desktop-security-appliance/"
+    region: "EU"
+    paid: false
