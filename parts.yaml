@@ -75,7 +75,7 @@ parts:
     job: pair a phone to the box for setup
     result: works
     tested: {opnsense: "26.7", pazuzu: "plugin 0.6.x", date: "2026-11", by: ZachBovard}
-    notes: The dongle a Hanbi box ships with.
+    notes: The dongle on Hanbi's own boxes today.
 
   - name: CSR 8510 Bluetooth dongle
     kind: bluetooth
