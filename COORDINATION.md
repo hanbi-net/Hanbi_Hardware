@@ -9,7 +9,8 @@ This repo is the source for the Hardware section of hanbi.net. Device entries ar
 | `manifest.yaml` | Proof assets for posts and the site, each with what was tested |
 | `assets/proof/` | Screenshots that `manifest.yaml` points to |
 | `template/device.yaml` | The fields every device entry uses |
-| `devices/` | One YAML file per device (none yet) |
+| `devices/` | One YAML file per whole box |
+| `parts.yaml` | Parts tried with Pazuzu (Wi-Fi cards, network adapters, Bluetooth dongles, hotspots), one entry per part and job, each with its result |
 | `guides/` | Step-by-step pages the site builds as they are; each cites its sources |
 
 ## Rules for anything published from here (18 Nov 2026)
@@ -28,16 +29,27 @@ This repo is the source for the Hardware section of hanbi.net. Device entries ar
 
 ## Pages the site builds
 
-Hardware home, then six pages under it:
+Hardware home, then seven pages under it:
 
 1. **Hanbi Certified**: boxes that passed the public test; they carry the badge.
 2. **Community tested**: clean runs reported by contributors, reviewed by Hanbi.
-3. **Known not to work**: tried and failed, with the reason and the version.
+3. **Known not to work**: tried and failed, with the reason and the version: boxes, and parts at the job they failed.
 4. **Untested candidates**: boxes picked from research that nobody has run the public test on yet.
-5. **Build your own Hanbi**: parts list, print files and the step-by-step build.
-6. **Contribute**: the device template and how to send a pull request.
+5. **Parts**: parts that did a job, or wait on a retest, from `parts.yaml`.
+6. **Build your own Hanbi**: parts list, print files and the step-by-step build.
+7. **Contribute**: the device template and how to send a pull request.
 
 Each device in the first four lists gets its own page, built from its file in `devices/`.
+
+## Parts
+
+`parts.yaml` lists each part once per job it was tried for, with `result` works, fails or retest.
+
+- A part that fails goes on Known not to work, named with the job it failed at, for example "Intel Centrino Wi-Fi
+  card (iwn driver): host a network". The same part can work at another job, so a failure never stands for the
+  whole part.
+- Parts that work, and parts waiting on a retest, go on the Parts page, grouped by kind, each with its job.
+- A part carries no tier and no badge. "Works" means it did that one job in that test.
 
 ## Guides
 
