@@ -50,8 +50,10 @@ on. Then run these. They only read, and they work in the OPNsense shell and in p
 | `tested.opnsense` | `opnsense-version`. |
 | `notes` | The BIOS version, from `kenv smbios.bios.version`. |
 
-These print no serial numbers or addresses; the `grep` on the disk list keeps the disk's serial number out. Don't
-paste `dmesg` or `ifconfig` output into an entry: both print hardware addresses.
+These print no serial numbers or addresses; the `grep` on the disk list keeps the disk's serial number out.
+
+Paste only what the ten commands print. If you add other output, remove hardware (MAC) addresses and serial numbers
+first.
 
 ## Licence
 
