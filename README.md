@@ -18,6 +18,11 @@ A part that failed stays listed, with the reason, so nobody buys it for that job
 
 ## Sending a result
 
+Without GitHub: fill in `template/result.txt` and post it on [r/hanbi_net](https://www.reddit.com/r/hanbi_net/)
+with the Hardware result flair, or email it to feedback@hanbi.net. Hanbi writes the entry from it.
+
+With GitHub:
+
 1. Run the Pazuzu setup on your box.
 2. For a whole box, copy `template/device.yaml` to `devices/<maker>-<model>.yaml` and fill it in (the commands below
    give you the details). For a part, add an entry to `parts.yaml` in the same shape as the others.

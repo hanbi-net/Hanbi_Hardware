@@ -37,7 +37,7 @@ Hardware home, then seven pages under it:
 4. **Untested candidates**: boxes picked from research that nobody has run the public test on yet.
 5. **Parts**: parts that did a job, or wait on a retest, from `parts.yaml`.
 6. **Build your own Hanbi**: parts list, print files and the step-by-step build.
-7. **Contribute**: the device template and how to send a pull request.
+7. **Contribute**: the result template, and the device template for a pull request.
 
 Each device in the first four lists gets its own page, built from its file in `devices/`.
 
@@ -66,11 +66,15 @@ For the site: keep the numbered sources and the "checked on" date on the page, a
 | Tier | Who puts it there | What it means |
 | --- | --- | --- |
 | Hanbi Certified | Hanbi, after running the certification test | Passed the public test on a unit Hanbi ran |
-| Community tested | A contributor's pull request, reviewed by Hanbi | Someone ran the public test and sent a clean result |
+| Community tested | A contributor's result, reviewed by Hanbi | Someone ran the public test and sent a clean result |
 | Known not to work | Anyone, reviewed by Hanbi | Tried and failed, with the reason and the version |
 | Untested candidates | Hanbi, from research | Not yet run through the public test |
 
 An untested candidate leaves `tier` blank. It moves to a tier once a run of the public test is on record.
+
+A result comes as a pull request, or without GitHub: `template/result.txt` filled in and posted on r/hanbi_net with
+the Hardware result flair, or emailed to feedback@hanbi.net. For a post or an email, Hanbi writes the entry. A
+posted result is credited to the Reddit name (`by: u/name`); an emailed one is listed without a name.
 
 Every Hanbi box runs the full public test before it ships, so it ships Hanbi Certified.
 

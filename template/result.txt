@@ -1,0 +1,23 @@
+Hardware result for hanbi.net/hardware
+
+Every stage completed? yes / no
+  If no: which stage, and what it said.
+Services up after a reboot? yes / no
+  Restart the box, then open System > Diagnostics > Services on its web page. If no: which ones.
+Pazuzu version (app and plugin):
+
+The ten commands. On the box, open a shell (at its console, sign in as root and choose 8, Shell) and run these.
+They only read, and print no serial numbers or addresses. Paste what they print below (on Reddit, as a code block).
+
+kenv smbios.system.maker
+kenv smbios.system.product
+kenv smbios.system.version
+kenv smbios.bios.version
+sysctl -n hw.model hw.ncpu
+grep "real memory" /var/run/dmesg.boot
+geom disk list | grep -E "Name|descr|Mediasize"
+pciconf -lv | grep -B3 "= network"
+usbconfig
+opnsense-version
+
+What they printed:

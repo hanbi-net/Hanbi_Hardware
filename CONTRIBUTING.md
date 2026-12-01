@@ -2,6 +2,9 @@
 
 Results from your own hardware are welcome: a whole box in `devices/`, or a part in `parts.yaml`.
 
+No GitHub needed: fill in `template/result.txt` and post it on r/hanbi_net with the Hardware result flair, or email
+it to feedback@hanbi.net, and Hanbi writes the entry. The rest of this page is for pull requests.
+
 - **Licence.** Contributions are made under the Apache License 2.0 (the LICENSE file), the same licence the rest of
   this repository carries. By contributing you license your work under it.
 - **Sign your commits.** Every commit needs a Developer Certificate of Origin sign-off, which says you wrote the
