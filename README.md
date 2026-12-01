@@ -1,7 +1,21 @@
-# Hanbi Hardware
+<p align="center"><img src="assets/hanbi-mark.png" alt="Hanbi" width="96"></p>
+<h1 align="center">Hanbi Hardware</h1>
+<p align="center">Boxes and parts that have been tried with Pazuzu on OPNsense, and what happened.</p>
+<p align="center">
+  <a href="https://hanbi.net/hardware/certified/"><img alt="Hanbi Certified: 0 boxes" src="https://img.shields.io/badge/Hanbi%20Certified-0%20boxes-39541A"></a>
+  <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-blue"></a>
+  <a href="https://hanbi.net/hardware/"><img alt="hanbi.net/hardware" src="https://img.shields.io/badge/hanbi.net-hardware-39541A"></a>
+</p>
 
-Hardware that has been tried with Pazuzu on OPNsense, and what happened. The Hardware pages on hanbi.net are built
-from the files here.
+## Hanbi Certified
+
+| Model | CPU | Ports | Tested on | Entry |
+| --- | --- | --- | --- | --- |
+| None yet | | | | |
+
+**[Run the test on your box](#sending-a-result)**: send the result as a Reddit post, an email or a pull request.
+
+The Hardware pages on hanbi.net are built from the files here.
 
 - `devices/`: one file per whole box (a firewall you can buy or build). Use `template/device.yaml`.
 - `parts.yaml`: parts that go in or on a box (Wi-Fi cards, network adapters, Bluetooth dongles, hotspots), each with
