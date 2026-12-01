@@ -14,7 +14,7 @@ tested:
   opnsense: ""      # e.g. 26.7.x
   pazuzu: ""        # app and plugin version
   date: ""          # YYYY-MM-DD
-  by: ""            # GitHub handle, credited on the page
+  by: ""            # GitHub handle, or u/name for a result posted on Reddit; credited on the page
 result: ""          # clean run, or what failed and at which stage
 known_issues: []
 notes: ""
