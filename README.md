@@ -7,13 +7,24 @@
   <a href="https://hanbi.net/hardware/"><img alt="hanbi.net/hardware" src="https://img.shields.io/badge/hanbi.net-hardware-39541A"></a>
 </p>
 
-## Hanbi Certified
+## 🧭 Start here
+
+Pick one row. The time is for that first step.
+
+| You have | Do this first | Time |
+|---|---|---|
+| A box running Pazuzu, five minutes | [Send a result](#-sending-a-result): the ten commands, pasted into a post or an email | 5 min |
+| A box, and GitHub | The same, as a pull request with a `devices/` file | 15 min |
+| A part you tried (Wi-Fi card, USB adapter, dongle) | One line in `parts.yaml`, or the same post with "part" in the title | 5 min |
+| No box yet | [Choosing a box for OPNsense](https://hanbi.net/hardware/choosing/) and the Certified table below | 10 min |
+
+## 🏅 Hanbi Certified
 
 | Model | CPU | Ports | Tested on | Entry |
 | --- | --- | --- | --- | --- |
 | None yet | | | | |
 
-**[Run the test on your box](#sending-a-result)**: send the result as a Reddit post, an email or a pull request.
+**[Run the test on your box](#-sending-a-result)**: send the result as a Reddit post, an email or a pull request.
 
 The Hardware pages on hanbi.net are built from the files here.
 
@@ -23,16 +34,22 @@ The Hardware pages on hanbi.net are built from the files here.
 - `manifest.yaml` and `assets/proof/`: proof screenshots, each with exactly what was tested.
 - `COORDINATION.md`: the tiers, the certification test and the rules for links.
 
-## What a result means
+## 🔍 What a result means
 
-Every result says what was tested, on which OPNsense and Pazuzu versions, on what date and by whom. "Works" means it
-did that one job in that test. It never means a part or a box is secure.
+**"Works" means it did that one job in that test.** Every result says what was tested, on which OPNsense and Pazuzu
+versions, on what date and by whom. It never means a part or a box is secure.
 
-A part that failed stays listed, with the reason, so nobody buys it for that job.
+**A part that failed stays listed, with the reason**, so nobody buys it for that job.
 
-## Sending a result
+| The entry says | It means | Do next |
+|---|---|---|
+| **Hanbi Certified** | Hanbi ran the full test on this box: every setup stage, services up after a restart, the ten commands on record. | Buy with the ports and version the entry names. |
+| **Works** (tester) | One person's result for one job, as sent. Hanbi checked the file, not the box. | Read the test date and version; send your own if it differs. |
+| **Known not to work** | Failed at a named stage on a named version. | Avoid it for that job, or send a result on a newer version. |
 
-Without GitHub: fill in `template/result.txt` and post it on [r/hanbi_net](https://www.reddit.com/r/hanbi_net/)
+## 📬 Sending a result
+
+**Without GitHub, five minutes:** fill in `template/result.txt` and post it on [r/hanbi_net](https://www.reddit.com/r/hanbi_net/)
 with the Hardware result flair, or email it to feedback@hanbi.net. Hanbi writes the entry from it.
 
 With GitHub:
@@ -43,7 +60,7 @@ With GitHub:
 3. Leave out serial numbers, IP and hardware addresses, Wi-Fi names, keys and QR codes, in the text and in photos.
 4. Open a pull request. Hanbi reviews it before it shows on the site.
 
-## Finding your box's details
+## 🧾 Finding your box's details
 
 Open a shell on the box: at its console, sign in as root and choose 8 (Shell), or connect over SSH if you have it
 on. Then run these. They only read, and they work in the OPNsense shell and in plain `sh`.
@@ -74,7 +91,7 @@ These print no serial numbers or addresses; the `grep` on the disk list keeps th
 Paste only what the ten commands print. If you add other output, remove hardware (MAC) addresses and serial numbers
 first.
 
-## Licence
+## ⚖️ Licence
 
 Apache-2.0 (see `LICENSE`), print files included. The licence covers the files, not the Hanbi or Pazuzu names or
 logos. A box you build yourself is not a Hanbi box, and is not Hanbi Certified unless Hanbi certifies it.
