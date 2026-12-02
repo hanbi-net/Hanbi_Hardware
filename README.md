@@ -44,7 +44,7 @@ versions, on what date and by whom. It never means a part or a box is secure.
 | The entry says | It means | Do next |
 |---|---|---|
 | **Hanbi Certified** | Hanbi ran the full test on this box: every setup stage, services up after a restart, the ten commands on record. | Buy with the ports and version the entry names. |
-| **Works** (tester) | One person's result for one job, as sent. Hanbi checked the file, not the box. | Read the test date and version; send your own if it differs. |
+| **Community tested** | One person's result for one job, as sent. Hanbi checked the file, not the box. | Read the test date and version; send your own if it differs. |
 | **Known not to work** | Failed at a named stage on a named version. | Avoid it for that job, or send a result on a newer version. |
 
 ## 📬 Sending a result
