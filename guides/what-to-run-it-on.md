@@ -80,10 +80,10 @@ with threat protection on [11]. Buying one also pays the people who make OPNsens
 
 Our own results, with dates. Each is one unit; a single unit is a report, not a pattern.
 
-- **15 Dec 2026, Protectli Vault V1410** (Celeron N5105, four Intel I226 ports, 8 GB; bought by Hanbi): took over a working firewall's
+- **15 Dec 2026, Protectli Vault V1410** (Celeron N5105, four Intel I226 ports, 8 GB; bought by us): took over a working firewall's
   whole configuration in one morning and has run it since. First speed test 358 Mbps down, 768 up (one run, fibre).
-  With Zenarmor (SQLite reports) and DNS and country blocklists, 87% of memory in use. Zenarmor's own hardware check
-  suggested Elasticsearch only at 8 GB and four cores; we chose SQLite to keep it light.
+  With Zenarmor (SQLite reports) and DNS and country blocklists, 87% of memory in use. Zenarmor asks at least 8 GB for
+  Elasticsearch reports [6]; we chose SQLite to keep it light.
 - **20 Nov to 15 Dec 2026, an old laptop with two Realtek USB network adapters (ure):** three kernel panics in four
   weeks, each in a different place, and 808 "spurious link down" messages from a USB adapter in one boot. The cause
   is not proven (the memory or the adapter's driver); a memory test is still to come. In October the same kind of
