@@ -19,7 +19,7 @@ known_issues:
   - "coreboot v0.9.4 stops many NVMe drives being detected on the V1210, V1211 and V1410; v0.9.3 and older are not affected (Protectli TSB-2026-001)"
   - "Protectli's M.2 Wi-Fi modules do not work on OPNsense (no FreeBSD driver)"
 notes: |
-  Tested by Hanbi, 15 Dec 2026 (not yet a run of the public test): took over a working firewall's whole configuration in one
+  Tested by Hanbi on a unit Hanbi bought, 15 Dec 2026 (not yet a run of the public test): took over a working firewall's whole configuration in one
   morning and has run it since. First speed test 358 Mbps down, 768 up (one run, fibre). With Zenarmor (SQLite reports)
   and DNS and country blocklists, 87% of memory in use.
   Protectli recommends installing the OS on an NVMe SSD rather than the eMMC, which wears under heavy writes.

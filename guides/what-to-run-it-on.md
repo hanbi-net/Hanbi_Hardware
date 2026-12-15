@@ -67,7 +67,8 @@ earn its place as a backup internet connection through a phone's hotspot (see [T
 ## Storage
 
 An SSD: 40 GB is comfortable, 120 GB recommended [1]. Zenarmor's reports take about 5 MB per hour for each Mbps of
-traffic [10].
+traffic [10]. Small built-in eMMC storage wears out under constant writes: Protectli recommends an NVMe SSD for
+the system on its Vaults, "due to eMMC wearing down after intensive read/write cycles" [12].
 
 ## OPNsense's own boxes
 
@@ -79,7 +80,7 @@ with threat protection on [11]. Buying one also pays the people who make OPNsens
 
 Our own results, with dates. Each is one unit; a single unit is a report, not a pattern.
 
-- **15 Dec 2026, Protectli Vault V1410** (Celeron N5105, four Intel I226 ports, 8 GB): took over a working firewall's
+- **15 Dec 2026, Protectli Vault V1410** (Celeron N5105, four Intel I226 ports, 8 GB; bought by Hanbi): took over a working firewall's
   whole configuration in one morning and has run it since. First speed test 358 Mbps down, 768 up (one run, fibre).
   With Zenarmor (SQLite reports) and DNS and country blocklists, 87% of memory in use. Zenarmor's own hardware check
   suggested Elasticsearch only at 8 GB and four cores; we chose SQLite to keep it light.
@@ -107,6 +108,7 @@ Our own results, with dates. Each is one unit; a single unit is a report, not a 
 9. OPNsense documentation, "Intrusion Prevention System": <https://docs.opnsense.org/manual/ips.html>
 10. OPNsense documentation, "Zenarmor (Sensei): Hardware Requirements": <https://docs.opnsense.org/vendor/sunnyvalley/zenarmor_hardwarerequirements.html>
 11. OPNsense shop, DEC700 series: <https://shop.opnsense.com/dec700-series-opnsense-desktop-security-appliance/>
+12. Protectli knowledge base, "V1000 Hardware Overview": <https://kb.protectli.com/kb/v1000-hardware-overview>
 
 ## Reports
 
