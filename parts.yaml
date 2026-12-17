@@ -94,3 +94,8 @@ parts:
     notes: >
       Switch on Maximize Compatibility and keep the Personal Hotspot screen open until the firewall has joined; an
       iPhone hides its hotspot otherwise.
+
+  # ---- To test (no result yet, so not on the site) ----
+  # Intel Dual Band Wireless-AC 3165 (3165NGW), M.2 2230 card from a Dell laptop: Wi-Fi (iwm) plus Bluetooth 4.2
+  # (Intel, needs a firmware file at each start). Jobs to try: pair a phone to the box for setup (Bluetooth, the one
+  # Intel controller not yet tried); join a phone's hotspot as backup internet (Wi-Fi, client only). Next teardown.
